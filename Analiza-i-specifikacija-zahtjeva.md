@@ -1,0 +1,9 @@
+|Rbr.|Naziv poglavlja|Upute
+|----|---------------|-----
+|2.  |Općeniti opis  |
+|2.1 |Perspektiva proizvoda | Softver bi bio namijenjen nastavnicima i asistentima. U softveru bi postojala baza svih studenata koji su upisani u pojedinom kolegiju. Softver bio bi samostalan i služio kao zamjena za trenutne tablice koje se koriste za evidentiranje bodova.
+|2.2 |Funkcije proizvoda | Funkcije softvera su: prijava nastavnika u sustav, unos studenata (skupnog bržeg unosa studenata), unos bodova studenata za svaki definirani element praćenja, sustav predlaže ocjenu na temelju bodova (predložena ocjena je samo prijedlog i nastavnik ima mogućnost dati drugu ocjenu), popis svih studenata koji nisu ostvarili uvjete za potpis i popis svih studenata koji su ostvarili uvjete za potpis (s prikazom detaljnih rezultata kontinuiranog praćenja za sve studente s potpisom).
+|2.3 |Karakteristike korisnika | Korisnici koji će imati mogućnost korištenja softvera su nastavnici. Nastavnici imaju mogućnost unosa svih podataka (koje su vezane uz njihov kolegij) i mogućnost ocjenjivanja studenata. 
+|2.4 | Ograničenja | Podaci su vezani uz rezultate vrednovanja te je potrebno ograničiti tako da pristup evidenciji imaju isključivo nastavnici. Nastavnici imaju pristup podacima studenta samo s njihovog kolegija (nemaju uvid u podatke drugih kolegija na kojima nisu prisutni).
+|2.5 | Pretpostavke i ovisnost | U slučaju ako se dogodi promjena zakonski regulativa, moramo im se prilagoditi. Naš softver ovisi o API.u, stoga ukoliko izađe nova verzija API-ja mi smo ga nužni ažurirati.
+|2.6 | Ostalo | Obuhvaćeni su svi postojeći elementi 
