@@ -6,6 +6,8 @@
 |Prioritet (1-5) | 1 |
 |Izvor/Porijeklo | Korisnički zahtjev |
 
+
+
 |Identifikator | 2 |
 |--------------| - |
 |Zahtjev | Sustav omogućuje pristup profilu studenata |
@@ -13,6 +15,8 @@
 |Način provjere | Nakon unosa bodova, bodovi za određeni kriterij će biti vidljivi na profilu studenta|
 |Prioritet (1-5) | 2 |
 |Izvor/Porijeklo | Korisnički zahtjev |
+
+
 
 |Identifikator | 3 |
 |--------------| - |
@@ -22,6 +26,8 @@
 |Prioritet (1-5) | 2 |
 |Izvor/Porijeklo | Korisnički zahtjev |
 
+
+
 |Identifikator | 4 |
 |--------------| - |
 |Zahtjev | Sustav omogućuje automatsko predlaganje ocjene |
@@ -29,6 +35,8 @@
 |Način provjere | Provjera na profilu studenta u sekciji predložena ocjena |
 |Prioritet (1-5) | 3 |
 |Izvor/Porijeklo | Korisnički zahtjev |
+
+
 
 |Identifikator | 5 |
 |--------------| - |
@@ -38,6 +46,8 @@
 |Prioritet (1-5) | 2 |
 |Izvor/Porijeklo | Korisnički zahtjev |
 
+
+
 |Identifikator | 6 |
 |--------------| - |
 |Zahtjev | Sustav omogućuje izradu statističkog izvještaja na temelju ostvarenih bodova i ocjena studenata |
@@ -46,6 +56,8 @@
 |Prioritet (1-5) | 4 |
 |Izvor/Porijeklo | Korisnički zahtjev |
 
+
+
 |Identifikator | 7 |
 |--------------| - |
 |Zahtjev | Sustav omogućuje dodavanje novih nastavnika |
@@ -53,6 +65,8 @@
 |Način provjere | Provjera nalazi li se profil nastavika u sustavu |
 |Prioritet (1-5) | 3 |
 |Izvor/Porijeklo | Korisnički zahtjev |
+
+
 
 |Identifikator | 8 |
 |--------------| - |
