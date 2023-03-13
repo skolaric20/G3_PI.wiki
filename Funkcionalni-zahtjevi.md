@@ -1,7 +1,7 @@
 |Identifikator | 1 |
 |--------------| - |
 |Zahtjev | Sustav omogućuje prijavu nastavnika/asistenata |
-|Obrazloženje | Omogućavanje prijave samo nastavnike i asistente  |
+|Obrazloženje | Omogućavanje prijave za samo nastavnike i asistente  |
 |Način provjere | Provjera podataka o nastavniku|
 |Prioritet (1-5) | 1 |
 |Izvor/Porijeklo | Korisnički zahtjev |
